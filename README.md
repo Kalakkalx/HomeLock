@@ -1,1 +1,4 @@
-# HomeLock
+# HomeLock v1.0 prototype
+Upload all files (including .github) to a GitHub repository. Open Actions > Build HomeLock APK > Run workflow, then download the HomeLock-APK artifact and extract the APK. Install manually. Open HomeLock, authenticate, enable its accessibility service and select apps.
+
+No INTERNET permission, accounts or ads. Android chooses available biometric modality; phone credential may be PIN, pattern or password. Timed grants run from authentication and clear on screen off. This is a best-effort accessibility app locker, not a system security boundary. Force stop, uninstall, permission revocation, some system windows and OEM background restrictions can bypass it. Not compiled or device-tested. Debug APK signing may differ between CI runs; uninstalling may be needed before updating. Settings and launcher should not be protected; avoid selecting your launcher. Test on non-sensitive apps first.
